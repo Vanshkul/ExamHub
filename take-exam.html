@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Take Exam | ExamHub</title>
+    <link rel="stylesheet" href="take-exam.css">
+</head>
+<body>
+    <header class="exam-header">
+        <a href="student-dashboard.html" class="brand">ExamHub</a>
+
+        <div class="timer-box">
+            <span>Time remaining</span>
+            <strong id="timer">--:--</strong>
+        </div>
+    </header>
+
+    <main class="exam-container">
+
+        <div id="loadingMessage" class="message-card">
+            Loading your examination...
+        </div>
+
+        <div id="examContent" hidden>
+
+            <section class="exam-intro">
+                <h1 id="examTitle">Examination</h1>
+                <p id="examProgress">Answer all questions carefully.</p>
+            </section>
+
+            <!-- Question navigation -->
+            <section class="question-navigation">
+                <h3>Question Navigation</h3>
+
+                <div class="navigation-legend">
+                    <span><i class="legend-dot answered-dot"></i> Answered</span>
+                    <span><i class="legend-dot unanswered-dot"></i> Unanswered</span>
+                </div>
+
+                <div id="questionNavigation" class="question-navigation-grid"></div>
+
+                <p id="navigationSummary"></p>
+            </section>
+
+            <!-- Questions -->
+            <div id="questionList"></div>
+
+            <div class="submit-area">
+                <p id="saveStatus">Your answers are saved as you go.</p>
+
+                <button id="submitBtn" type="button">
+                    Submit Examination
+                </button>
+            </div>
+
+        </div>
+
+        <div id="resultMessage" class="message-card" hidden></div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="take-exam.js"></script>
+</body>
+</html>

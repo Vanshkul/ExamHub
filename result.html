@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Result | ExamHub</title>
+    <link rel="stylesheet" href="result.css">
+</head>
+<body>
+
+    <div class="result-container">
+
+        <header class="result-header">
+            <h1>ExamHub</h1>
+            <a href="student-dashboard.html">Back to Dashboard</a>
+        </header>
+
+        <main class="result-content">
+
+            <h2>Examination Result</h2>
+            <p class="subtitle">Your examination performance summary</p>
+
+            <div id="resultMessage" class="message">
+                Loading your result...
+            </div>
+
+            <section id="resultDetails" class="result-details" hidden>
+
+                <h3 id="examTitle">Examination</h3>
+
+                <div class="score-box">
+                    <p>Marks Obtained</p>
+                    <h2 id="score">0 / 0</h2>
+                </div>
+
+                <div class="result-grid">
+
+                    <div class="detail-card">
+                        <span>Percentage</span>
+                        <strong id="percentage">0%</strong>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>Final Result</span>
+                        <strong id="passStatus">--</strong>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>Submission Status</span>
+                        <strong id="submissionStatus">--</strong>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>Submitted On</span>
+                        <strong id="submittedDate">--</strong>
+                    </div>
+
+                </div>
+
+                <p class="passing-note">
+                    Passing percentage: 40%
+                </p>
+
+                <a href="student-dashboard.html" class="back-button">
+                    Return to Student Dashboard
+                </a>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="result.js"></script>
+
+</body>
+</html>

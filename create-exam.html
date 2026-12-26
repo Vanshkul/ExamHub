@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Exam | ExamHub</title>
+    <link rel="stylesheet" href="create-exam.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h2>ExamHub</h2>
+        <p>Professor Exam Builder</p>
+      </div>
+      <a href="professor-dashboard.html">Back to Dashboard</a>
+    </header>
+
+    <main class="container">
+      <section class="page-heading">
+        <h1 id="pageTitle">Create a New Exam</h1>
+        <p id="pageSubtitle">
+          Enter the exam details and add your multiple-choice questions.
+        </p>
+      </section>
+
+      <form id="examForm">
+        <section class="panel">
+          <h2>Exam Details</h2>
+
+          <label for="examTitle">Exam Title</label>
+          <input
+            type="text"
+            id="examTitle"
+            placeholder="Example: Mathematics Unit Test"
+            required
+          />
+
+          <label for="examDescription">Description</label>
+          <textarea
+            id="examDescription"
+            placeholder="Enter exam instructions or description"
+            rows="3"
+          ></textarea>
+
+          <label for="examDuration">Duration (minutes)</label>
+          <input
+            type="number"
+            id="examDuration"
+            min="1"
+            max="300"
+            value="30"
+            required
+          />
+
+          <div class="date-grid">
+            <div>
+              <label for="startsAt">Start Time (optional)</label>
+              <input type="datetime-local" id="startsAt" />
+            </div>
+
+            <div>
+              <label for="endsAt">End Time (optional)</label>
+              <input type="datetime-local" id="endsAt" />
+            </div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="questions-heading">
+            <div>
+              <h2>Exam Questions</h2>
+              <p>Add at least one multiple-choice question.</p>
+            </div>
+
+            <button type="button" id="addQuestionBtn" class="secondary-btn">
+              + Add Question
+            </button>
+          </div>
+
+          <div id="questionsContainer"></div>
+        </section>
+
+        <div id="message" class="message"></div>
+
+        <div class="form-actions">
+          <button
+            type="submit"
+            value="draft"
+            id="saveDraftBtn"
+            class="secondary-btn"
+          >
+            Save as Draft
+          </button>
+
+          <button
+            type="submit"
+            value="published"
+            id="publishExamBtn"
+            class="primary-btn"
+          >
+            Publish Exam
+          </button>
+        </div>
+      </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="create-exam.js"></script>
+  </body>
+</html>

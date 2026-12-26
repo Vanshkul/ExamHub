@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ExamHub | Account Access</title>
+
+    <link rel="stylesheet" href="auth.css">
+</head>
+
+<body>
+
+    <div class="auth-container">
+
+        <div class="auth-left">
+            <h1>Exam<span>Hub</span></h1>
+
+            <h2>Your Journey.<br>Your Success.</h2>
+
+            <p>
+                Access your examinations, manage your
+                academic profile and track your progress.
+            </p>
+
+            <div class="auth-decoration">
+                🎓
+            </div>
+        </div>
+
+
+        <div class="auth-right">
+
+            <h2>Welcome to ExamHub</h2>
+
+            <p class="subtitle">
+                Select your account type to continue.
+            </p>
+
+            <div class="role-buttons">
+
+                <button id="studentMode" class="role-btn active">
+                    Student
+                </button>
+
+                <button id="professorMode" class="role-btn">
+                    Professor
+                </button>
+
+            </div>
+
+
+            <div class="form-switch">
+
+                <button id="loginTab" class="tab active">
+                    Login
+                </button>
+
+                <button id="signupTab" class="tab">
+                    Student Sign Up
+                </button>
+
+            </div>
+
+
+            <!-- Login Form -->
+
+            <form id="loginForm">
+
+                <label>Email Address</label>
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit" class="submit-btn">
+                    Login
+                </button>
+
+            </form>
+
+
+            <!-- Student Signup Form -->
+
+            <form id="signupForm" class="hidden">
+
+                <label>Full Name</label>
+
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Enter your full name"
+                    maxlength="100"
+                    required
+                >
+
+                <label>Email Address</label>
+
+                <input
+                    type="email"
+                    id="signupEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label>Roll Number</label>
+
+                <input
+                    type="text"
+                    id="rollNumber"
+                    placeholder="Enter your roll number"
+                    maxlength="30"
+                    required
+                >
+
+                <label>Class</label>
+
+                <input
+                    type="text"
+                    id="className"
+                    placeholder="Example: BCA First Year"
+                    maxlength="50"
+                    required
+                >
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    id="signupPassword"
+                    placeholder="Minimum 8 characters"
+                    minlength="8"
+                    required
+                >
+
+                <button type="submit" class="submit-btn">
+                    Create Student Account
+                </button>
+
+            </form>
+
+
+            <p id="message" role="status" aria-live="polite"></p>
+
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="auth.js"></script>
+
+</body>
+</html>

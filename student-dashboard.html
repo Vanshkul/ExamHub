@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>ExamHub | Student Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <!-- Sidebar -->
+
+      <aside class="sidebar">
+        <h2 class="logo">Exam<span>Hub</span></h2>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <a href="#overview" class="menu-item active">
+          <span>▦</span> Overview
+        </a>
+
+        <a href="#profile" class="menu-item"> <span>👤</span> My Profile </a>
+
+        <a href="#exams" class="menu-item"> <span>📝</span> Available Exams </a>
+
+        <a href="#results" class="menu-item"> <span>📊</span> My Results </a>
+
+        <a href="#progress" class="menu-item"> <span>📈</span> My Progress </a>
+
+        <div class="sidebar-bottom">
+          <button id="logoutBtn" class="logout-btn">↪ Logout</button>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+
+      <main class="main-content" id="overview">
+        <header class="topbar">
+          <div>
+            <h2>Student Dashboard</h2>
+            <p>Welcome to your learning space!</p>
+          </div>
+
+          <div class="user-avatar" id="avatar">S</div>
+        </header>
+
+        <!-- Welcome -->
+
+        <section class="welcome-card">
+          <div>
+            <p>WELCOME BACK!</p>
+
+            <h1>Hello, <span id="studentName">Student</span> 👋</h1>
+
+            <p>Ready to achieve something great today?</p>
+          </div>
+
+          <div class="welcome-icon">🎓</div>
+        </section>
+
+        <!-- Statistics -->
+
+        <section class="stats-grid">
+          <div class="stat-card">
+            <span>📚</span>
+            <p>Total Exams</p>
+            <h2 id="totalExams">0</h2>
+          </div>
+
+          <div class="stat-card">
+            <span>✅</span>
+            <p>Completed Exams</p>
+            <h2 id="completedExams">0</h2>
+          </div>
+
+          <div class="stat-card">
+            <span>⏳</span>
+            <p>Upcoming Exams</p>
+            <h2 id="upcomingExams">0</h2>
+          </div>
+
+          <div class="stat-card">
+            <span>🏆</span>
+            <p>Average Marks</p>
+            <h2 id="averageMarks">--</h2>
+          </div>
+        </section>
+
+        <!-- Profile -->
+
+        <section class="content-card" id="profile">
+          <div class="section-title">
+            <h2>My Profile</h2>
+            <span>Student Information</span>
+          </div>
+
+          <div class="profile-grid">
+            <div>
+              <label>Full Name</label>
+              <p id="profileName">Loading...</p>
+            </div>
+
+            <div>
+              <label>Email Address</label>
+              <p id="profileEmail">Loading...</p>
+            </div>
+
+            <div>
+              <label>Roll Number</label>
+              <p id="profileRoll">Loading...</p>
+            </div>
+
+            <div>
+              <label>Class</label>
+              <p id="profileClass">Loading...</p>
+            </div>
+
+            <div>
+              <label>Account Type</label>
+              <p>Student</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Exams -->
+
+        <section class="content-card" id="exams">
+          <div class="section-title">
+            <h2>Available Examinations</h2>
+            <span>Published examinations</span>
+          </div>
+
+          <div id="examList">
+            <div class="empty-state">
+              <div>⏳</div>
+              <h3>Loading examinations...</h3>
+              <p>Please wait while we load your exams.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Student Results Section -->
+        <section class="dashboard-section" id="results">
+          <div class="section-heading">
+            <h2>My Examination Results</h2>
+            <p>View your completed examinations and scores.</p>
+          </div>
+
+          <div id="resultsList">
+            <div class="empty-state">
+              <h3>Loading your results...</h3>
+            </div>
+          </div>
+        </section>
+
+        <!-- Academic Progress -->
+        <section class="content-card" id="progress">
+          <div class="section-title">
+            <h2>My Academic Progress</h2>
+            <span>Your examination performance</span>
+          </div>
+
+          <div id="academicProgress">
+            <div class="empty-state">
+              <h3>Loading your progress...</h3>
+            </div>
+          </div>
+        </section>
+
+        <footer>© 2026 ExamHub | Student Portal</footer>
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="supabase-config.js"></script>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>

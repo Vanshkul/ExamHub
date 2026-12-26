@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Professor Dashboard | ExamHub</title>
+    <link rel="stylesheet" href="professor-dashboard.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <h2>Exam<span>Hub</span></h2>
+      <p class="side-label">PROFESSOR PORTAL</p>
+
+      <nav>
+        <a href="#overview" class="active">Dashboard</a>
+        <a href="#exams">My Exams</a>
+        <a href="#results">Student Results</a>
+        <a href="#profile">My Profile</a>
+      </nav>
+
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1>Professor Dashboard</h1>
+          <p>Manage your examinations and students.</p>
+        </div>
+        <div class="user-avatar" id="avatar">P</div>
+      </header>
+
+      <section class="welcome-card" id="overview">
+        <div>
+          <h2>Welcome, <span id="professorName">Professor</span>!</h2>
+          <p>Ready to create your next examination?</p>
+        </div>
+        <button onclick="showComingSoon()">+ Create Exam</button>
+      </section>
+
+      
+<section class="stats-grid">
+
+    <div class="stat-card">
+        <p>Total Exams</p>
+        <h2 id="totalExams">0</h2>
+    </div>
+
+    <div class="stat-card">
+        <p>Published Exams</p>
+        <h2 id="publishedExams">0</h2>
+    </div>
+
+    <div class="stat-card">
+        <p>Total Students</p>
+        <h2 id="totalStudents">0</h2>
+    </div>
+
+    <div class="stat-card">
+        <p>Results Generated</p>
+        <h2 id="resultsGenerated">0</h2>
+    </div>
+
+</section>
+
+
+      
+<section class="content-card" id="exams">
+
+    <div class="section-heading">
+        <div>
+            <h2>My Examinations</h2>
+            <p>Manage your created examinations.</p>
+        </div>
+
+        <button onclick="showComingSoon()">
+            + Create Exam
+        </button>
+    </div>
+
+    <div id="professorExamList">
+        <p>Loading your examinations...</p>
+    </div>
+
+</section>
+
+
+      <section class="content-card" id="results">
+        <h2>Student Results</h2>
+        <p>View examination scores and student performance.</p>
+
+        <div id="professorResults">
+          <p>Loading student results...</p>
+        </div>
+      </section>
+
+      <section class="content-card" id="profile">
+        <h2>Professor Profile</h2>
+        <p><strong>Name:</strong> <span id="profileName">Loading...</span></p>
+        <p><strong>Email:</strong> <span id="profileEmail">Loading...</span></p>
+        <p><strong>Role:</strong> Professor</p>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="professor-dashboard.js"></script>
+  </body>
+</html>
