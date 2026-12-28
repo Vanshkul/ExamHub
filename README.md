@@ -34,3 +34,6 @@ This project was developed to demonstrate practical skills in web development, d
 
 ## Developer
 Developed as an academic and portfolio project.
+## Project Screenshot
+
+![ExamHub Home Page](ExamHub_home.png)
